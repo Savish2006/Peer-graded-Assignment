@@ -1,1 +1,1 @@
-# Capstone
+# Peer-graded Assignment: GPU Specialization Capstone Project
